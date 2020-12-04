@@ -29,6 +29,7 @@
     <string name="callFailed_server_unreachable" msgid="7004372091099175338">"Serveur injoignable."</string>
     <string name="callFailed_number_unreachable" msgid="2855741498610643943">"Numéro injoignable."</string>
     <string name="callFailed_invalid_credentials" msgid="1915881596632385418">"Nom d\'utilisateur ou mot de passe incorrect."</string>
+    <string name="callFailed_invalid_number_format" msgid="3171016382987224989">"Format de numero non valide (numero incomplet)"</string>
     <string name="callFailed_out_of_network" msgid="3725361800376129141">"Appel en dehors du réseau."</string>
     <string name="callFailed_server_error" msgid="8449565039784274698">"Erreur serveur : réessayez plus tard."</string>
     <string name="callFailed_noSignal" msgid="7700332004458210245">"Aucun signal."</string>
