@@ -59,4 +59,5 @@
     <string name="callFailed_data_disabled" msgid="8592999219489448277">"Het gesprek is beëindigd omdat mobiele data uitstaan."</string>
     <string name="callFailed_data_limit_reached_description" msgid="3739097798746751739">"Het gesprek is beëindigd omdat de limiet voor mobiele data is bereikt."</string>
     <string name="callFailed_data_limit_reached" msgid="3018609096563149722">"Datalimiet bereikt. Gesprek beëindigd."</string>
+    <string name="callFailed_invalid_number_format">Ongeldig nummerformaat (onvolledig nummer)</string>
 </resources>
