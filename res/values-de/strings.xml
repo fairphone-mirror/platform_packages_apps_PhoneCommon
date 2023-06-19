@@ -59,4 +59,5 @@
     <string name="callFailed_data_disabled" msgid="8592999219489448277">"Der Anruf wurde beendet, weil Mobildaten deaktiviert wurden."</string>
     <string name="callFailed_data_limit_reached_description" msgid="3739097798746751739">"Der Anruf wurde beendet, weil das Mobilfunkdatenlimit erreicht wurde."</string>
     <string name="callFailed_data_limit_reached" msgid="3018609096563149722">"Datenlimit erreicht. Anruf wurde beendet."</string>
+    <string name="callFailed_invalid_number_format">Ungültiges Nummernformat (unvollständige Nummer)</string>
 </resources>
