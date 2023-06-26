@@ -59,5 +59,4 @@
     <string name="callFailed_data_disabled" msgid="8592999219489448277">"L\'appel a été interrompu suite à la désactivation des données mobiles."</string>
     <string name="callFailed_data_limit_reached_description" msgid="3739097798746751739">"L\'appel a été interrompu, car la limite de données mobiles a été atteinte."</string>
     <string name="callFailed_data_limit_reached" msgid="3018609096563149722">"Limite de données atteinte. Appel interrompu."</string>
-    <string name="callFailed_invalid_number_format">Format de numéro non valide (numéro incomplet)</string>
 </resources>
