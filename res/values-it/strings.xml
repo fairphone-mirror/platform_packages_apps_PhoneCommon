@@ -59,5 +59,4 @@
     <string name="callFailed_data_disabled" msgid="8592999219489448277">"La chiamata è stata terminata perché la rete dati è stata disattivata."</string>
     <string name="callFailed_data_limit_reached_description" msgid="3739097798746751739">"La chiamata è stata terminata perché è stato raggiunto il limite di dati del cellulare."</string>
     <string name="callFailed_data_limit_reached" msgid="3018609096563149722">"Limite di dati raggiunto. Chiamata terminata."</string>
-    <string name="callFailed_invalid_number_format">Formato del numero non valido (numero incompleto)</string>
 </resources>
